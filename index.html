@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OYC Sailing | San Francisco Bay Charters</title>
+  <meta name="description" content="Set sail on San Francisco Bay with OYC Sailing. Private yacht charters, sunset cruises, and adventure sailing experiences on the beautiful Bay." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-icon">&#9651;</span>
+        OYC Sailing
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#boat">The Boat</a></li>
+        <li><a href="#experiences">Experiences</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#book" class="btn-nav">Book Now</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">San Francisco Bay Area</p>
+      <h1 class="hero-title">Sail the Bay.<br/>Feel Alive.</h1>
+      <p class="hero-sub">Private yacht charters under the Golden Gate and beyond. Whether you're celebrating, exploring, or just escaping — we'll take you there.</p>
+      <div class="hero-ctas">
+        <a href="#book" class="btn-primary">Book a Charter</a>
+        <a href="#experiences" class="btn-ghost">See Experiences</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== HIGHLIGHTS BAR ===== -->
+  <section class="highlights">
+    <div class="highlights-grid">
+      <div class="highlight-item">
+        <span class="highlight-icon">&#9825;</span>
+        <span class="highlight-text">Private & Intimate</span>
+      </div>
+      <div class="highlight-item">
+        <span class="highlight-icon">&#9788;</span>
+        <span class="highlight-text">Year-Round Sailing</span>
+      </div>
+      <div class="highlight-item">
+        <span class="highlight-icon">&#9971;</span>
+        <span class="highlight-text">USCG Licensed Captain</span>
+      </div>
+      <div class="highlight-item">
+        <span class="highlight-icon">&#10022;</span>
+        <span class="highlight-text">Up to 6 Guests</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrap">
+          <div class="about-image">
+            <!-- Replace src with your actual photo -->
+            <img src="images/about.jpg" alt="Captain and crew on the Bay" onerror="this.parentElement.classList.add('img-placeholder')" />
+            <div class="about-badge">
+              <strong>10+</strong>
+              <span>Years on the Bay</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-content">
+          <p class="section-eyebrow">About OYC Sailing</p>
+          <h2 class="section-title">Born on the Bay, <br/>Built for You</h2>
+          <p>OYC Sailing is a passion project turned charter company, rooted in the waters of San Francisco Bay. We believe the best way to experience the Bay is from the water — with the city skyline on one side, the Golden Gate on the other, and the wind in your sails.</p>
+          <p>Our captain brings years of local sailing knowledge, navigating these legendary waters through fog, sunshine, and everything in between. Every charter is private — just you, your crew, and the Bay.</p>
+          <div class="about-stats">
+            <div class="stat">
+              <strong>500+</strong>
+              <span>Happy Sailors</span>
+            </div>
+            <div class="stat">
+              <strong>100%</strong>
+              <span>Private Charters</span>
+            </div>
+            <div class="stat">
+              <strong>5&#9733;</strong>
+              <span>Rated Experience</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== THE BOAT ===== -->
+  <section class="boat section" id="boat">
+    <div class="container">
+      <div class="section-header centered">
+        <p class="section-eyebrow">The Vessel</p>
+        <h2 class="section-title">Meet the Boat</h2>
+        <p class="section-desc">A beautiful, well-maintained sailing yacht perfectly suited to the varied conditions of San Francisco Bay.</p>
+      </div>
+      <div class="boat-grid">
+        <div class="boat-images">
+          <div class="boat-img-main">
+            <img src="images/boat-main.jpg" alt="OYC Sailing yacht" onerror="this.parentElement.classList.add('img-placeholder')" />
+          </div>
+          <div class="boat-img-row">
+            <div class="boat-img-sm">
+              <img src="images/boat-cockpit.jpg" alt="Cockpit" onerror="this.parentElement.classList.add('img-placeholder')" />
+            </div>
+            <div class="boat-img-sm">
+              <img src="images/boat-cabin.jpg" alt="Cabin interior" onerror="this.parentElement.classList.add('img-placeholder')" />
+            </div>
+          </div>
+        </div>
+        <div class="boat-specs">
+          <h3>Vessel Specs</h3>
+          <ul class="specs-list">
+            <li>
+              <span class="spec-label">Type</span>
+              <span class="spec-value">Sailing Yacht</span>
+            </li>
+            <li>
+              <span class="spec-label">Length</span>
+              <span class="spec-value">38 ft</span>
+            </li>
+            <li>
+              <span class="spec-label">Capacity</span>
+              <span class="spec-value">Up to 6 guests</span>
+            </li>
+            <li>
+              <span class="spec-label">Home Port</span>
+              <span class="spec-value">San Francisco Bay</span>
+            </li>
+            <li>
+              <span class="spec-label">Safety</span>
+              <span class="spec-value">USCG Certified</span>
+            </li>
+            <li>
+              <span class="spec-label">Engine</span>
+              <span class="spec-value">Diesel Auxiliary</span>
+            </li>
+          </ul>
+          <div class="amenities">
+            <h4>On-Board Amenities</h4>
+            <ul class="amenities-list">
+              <li>&#10003; Fully equipped galley</li>
+              <li>&#10003; Comfortable cabin &amp; seating</li>
+              <li>&#10003; Safety gear &amp; life jackets</li>
+              <li>&#10003; Bluetooth sound system</li>
+              <li>&#10003; Cooler for food &amp; drinks</li>
+              <li>&#10003; Foul-weather gear available</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCES ===== -->
+  <section class="experiences section" id="experiences">
+    <div class="container">
+      <div class="section-header centered">
+        <p class="section-eyebrow">What We Offer</p>
+        <h2 class="section-title">Choose Your Adventure</h2>
+        <p class="section-desc">Every charter is private and customizable. Here are some of our most popular ways to spend time on the Bay.</p>
+      </div>
+      <div class="exp-grid">
+        <div class="exp-card">
+          <div class="exp-icon">&#127774;</div>
+          <h3>Sunset Cruise</h3>
+          <p>Watch the sun dip behind the Golden Gate while you sail San Francisco Bay. Our most romantic and popular outing — perfect for couples and special occasions.</p>
+          <span class="exp-duration">2–3 hours</span>
+        </div>
+        <div class="exp-card">
+          <div class="exp-icon">&#9752;</div>
+          <h3>Bay Exploration</h3>
+          <p>A daytime adventure around the Bay — past Alcatraz, under the Bay Bridge, and along the stunning SF skyline. Great for visitors and locals alike.</p>
+          <span class="exp-duration">3–4 hours</span>
+        </div>
+        <div class="exp-card">
+          <div class="exp-icon">&#127867;</div>
+          <h3>Private Celebration</h3>
+          <p>Birthdays, anniversaries, proposals, bachelorette parties — celebrate on the water in style. Bring your own food and drinks, we'll handle the rest.</p>
+          <span class="exp-duration">Flexible</span>
+        </div>
+        <div class="exp-card">
+          <div class="exp-icon">&#9875;</div>
+          <h3>Learn to Sail</h3>
+          <p>Curious about sailing? Get hands-on time at the helm with our experienced captain. Learn the basics and feel the thrill of steering your own course.</p>
+          <span class="exp-duration">3–4 hours</span>
+        </div>
+        <div class="exp-card">
+          <div class="exp-icon">&#127758;</div>
+          <h3>Golden Gate Passage</h3>
+          <p>Sail through the iconic Golden Gate strait and out toward the open Pacific. A bucket-list experience for any sailor or Bay Area adventurer.</p>
+          <span class="exp-duration">4–5 hours</span>
+        </div>
+        <div class="exp-card">
+          <div class="exp-icon">&#128084;</div>
+          <h3>Corporate & Group</h3>
+          <p>Team building, client entertainment, or company outings — the Bay is your boardroom. Custom packages available for groups up to 6.</p>
+          <span class="exp-duration">Custom</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHAT'S INCLUDED ===== -->
+  <section class="included section">
+    <div class="container">
+      <div class="included-inner">
+        <div class="included-text">
+          <p class="section-eyebrow">Every Charter Includes</p>
+          <h2 class="section-title">Everything You Need,<br/>Nothing You Don't</h2>
+          <p>We handle the sailing — you handle the fun. All charters include a USCG-licensed captain, safety equipment, and a fully prepared vessel. Just show up and enjoy.</p>
+          <ul class="included-list">
+            <li><span>&#10003;</span> USCG-licensed captain</li>
+            <li><span>&#10003;</span> Life jackets &amp; safety gear</li>
+            <li><span>&#10003;</span> Fuel &amp; marina fees</li>
+            <li><span>&#10003;</span> Bay navigation &amp; local knowledge</li>
+            <li><span>&#10003;</span> Flexible pickup location</li>
+            <li><span>&#10003;</span> Bluetooth speaker system</li>
+          </ul>
+          <p class="bring-note"><strong>Bring your own:</strong> food, drinks, and anything else you'd like to enjoy on the water.</p>
+        </div>
+        <div class="included-image">
+          <img src="images/included.jpg" alt="Sailing on the Bay" onerror="this.parentElement.classList.add('img-placeholder')" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRICING ===== -->
+  <section class="pricing section" id="pricing">
+    <div class="container">
+      <div class="section-header centered">
+        <p class="section-eyebrow">Pricing</p>
+        <h2 class="section-title">Simple, Transparent Rates</h2>
+        <p class="section-desc">All charters are private and priced per trip — not per person. Split the cost with your group.</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <div class="pricing-top">
+            <h3>Sunset Cruise</h3>
+            <div class="price"><span>$</span>450</div>
+            <p class="price-note">2–3 hours · up to 6 guests</p>
+          </div>
+          <ul class="pricing-features">
+            <li>Evening departure</li>
+            <li>Golden Gate views</li>
+            <li>Captain included</li>
+            <li>Bring your own refreshments</li>
+          </ul>
+          <a href="#book" class="btn-outline">Book This</a>
+        </div>
+        <div class="pricing-card featured">
+          <div class="pricing-badge">Most Popular</div>
+          <div class="pricing-top">
+            <h3>Bay Adventure</h3>
+            <div class="price"><span>$</span>550</div>
+            <p class="price-note">3–4 hours · up to 6 guests</p>
+          </div>
+          <ul class="pricing-features">
+            <li>Full Bay exploration</li>
+            <li>Alcatraz &amp; Bay Bridge views</li>
+            <li>Captain &amp; navigation</li>
+            <li>Customizable route</li>
+          </ul>
+          <a href="#book" class="btn-primary">Book This</a>
+        </div>
+        <div class="pricing-card">
+          <div class="pricing-top">
+            <h3>Full Day</h3>
+            <div class="price"><span>$</span>950</div>
+            <p class="price-note">6–8 hours · up to 6 guests</p>
+          </div>
+          <ul class="pricing-features">
+            <li>Golden Gate passage option</li>
+            <li>Lunch on the water</li>
+            <li>Flexible itinerary</li>
+            <li>Perfect for special events</li>
+          </ul>
+          <a href="#book" class="btn-outline">Book This</a>
+        </div>
+      </div>
+      <p class="pricing-note">Custom durations and special event pricing available — just ask when you fill out the booking form.</p>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <div class="section-header centered">
+        <p class="section-eyebrow">Life on the Bay</p>
+        <h2 class="section-title">The Experience</h2>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item large">
+          <img src="images/gallery-1.jpg" alt="Golden Gate from the water" onerror="this.parentElement.classList.add('img-placeholder')" />
+        </div>
+        <div class="gallery-item">
+          <img src="images/gallery-2.jpg" alt="SF skyline from sailboat" onerror="this.parentElement.classList.add('img-placeholder')" />
+        </div>
+        <div class="gallery-item">
+          <img src="images/gallery-3.jpg" alt="Sunset on the Bay" onerror="this.parentElement.classList.add('img-placeholder')" />
+        </div>
+        <div class="gallery-item">
+          <img src="images/gallery-4.jpg" alt="Sailing under the bridge" onerror="this.parentElement.classList.add('img-placeholder')" />
+        </div>
+        <div class="gallery-item large">
+          <img src="images/gallery-5.jpg" alt="Happy guests on deck" onerror="this.parentElement.classList.add('img-placeholder')" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials section">
+    <div class="container">
+      <div class="section-header centered">
+        <p class="section-eyebrow">Reviews</p>
+        <h2 class="section-title">What Sailors Say</h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"Absolutely magical evening. Watching the sunset from under the Golden Gate was something I'll never forget. The captain was knowledgeable, personable, and made us feel totally safe."</p>
+          <div class="testimonial-author">
+            <strong>Sarah M.</strong>
+            <span>Anniversary Cruise</span>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"We did a Bay Adventure for my partner's birthday — it was the highlight of our whole trip to San Francisco. The views of Alcatraz and the skyline from the water are unreal."</p>
+          <div class="testimonial-author">
+            <strong>James T.</strong>
+            <span>Bay Adventure</span>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"Booked for our team outing and everyone loved it. The captain went through the Golden Gate — something none of us had ever done on a sailboat. Highly recommend for groups."</p>
+          <div class="testimonial-author">
+            <strong>Priya R.</strong>
+            <span>Corporate Outing</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BOOKING FORM ===== -->
+  <section class="booking section" id="book">
+    <div class="container">
+      <div class="booking-inner">
+        <div class="booking-info">
+          <p class="section-eyebrow">Ready to Sail?</p>
+          <h2 class="section-title">Book Your Charter</h2>
+          <p>Fill out the form and we'll get back to you within 24 hours to confirm availability and finalize details. Can't wait to sail with you.</p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <span class="contact-icon">&#9993;</span>
+              <div>
+                <strong>Email</strong>
+                <a href="mailto:info@oycsailing.com">info@oycsailing.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">&#9742;</span>
+              <div>
+                <strong>Phone</strong>
+                <a href="tel:+14155550199">(415) 555-0199</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">&#9875;</span>
+              <div>
+                <strong>Home Port</strong>
+                <span>San Francisco Bay, CA</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <form class="booking-form" id="booking-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="first-name">First Name *</label>
+              <input type="text" id="first-name" name="firstName" required placeholder="Jane" />
+            </div>
+            <div class="form-group">
+              <label for="last-name">Last Name *</label>
+              <input type="text" id="last-name" name="lastName" required placeholder="Smith" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" required placeholder="jane@example.com" />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" name="phone" placeholder="(415) 555-0100" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="charter-type">Charter Type *</label>
+              <select id="charter-type" name="charterType" required>
+                <option value="" disabled selected>Select an experience</option>
+                <option value="sunset">Sunset Cruise (2–3 hrs)</option>
+                <option value="bay">Bay Adventure (3–4 hrs)</option>
+                <option value="full-day">Full Day (6–8 hrs)</option>
+                <option value="golden-gate">Golden Gate Passage</option>
+                <option value="celebration">Private Celebration</option>
+                <option value="corporate">Corporate / Group</option>
+                <option value="custom">Custom — Let's Talk</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="guests">Number of Guests *</label>
+              <select id="guests" name="guests" required>
+                <option value="" disabled selected>How many?</option>
+                <option value="1">1 guest</option>
+                <option value="2">2 guests</option>
+                <option value="3">3 guests</option>
+                <option value="4">4 guests</option>
+                <option value="5">5 guests</option>
+                <option value="6">6 guests</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="date">Preferred Date *</label>
+              <input type="date" id="date" name="date" required />
+            </div>
+            <div class="form-group">
+              <label for="time">Preferred Time</label>
+              <select id="time" name="time">
+                <option value="" disabled selected>Any preference?</option>
+                <option value="morning">Morning (8am–12pm)</option>
+                <option value="afternoon">Afternoon (12pm–4pm)</option>
+                <option value="sunset">Sunset (4pm–8pm)</option>
+                <option value="flexible">Flexible</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group full-width">
+            <label for="occasion">Occasion / Special Requests</label>
+            <textarea id="occasion" name="occasion" rows="4" placeholder="Tell us about the occasion, any special requests, or questions you have..."></textarea>
+          </div>
+          <div class="form-group full-width form-checkbox">
+            <label class="checkbox-label">
+              <input type="checkbox" id="newsletter" name="newsletter" />
+              <span>I'd like to receive updates and special offers from OYC Sailing</span>
+            </label>
+          </div>
+          <button type="submit" class="btn-primary btn-full">Send Booking Request</button>
+          <p class="form-disclaimer">We'll respond within 24 hours to confirm availability. No payment required yet.</p>
+          <div class="form-success" id="form-success">
+            <span>&#10003;</span>
+            <strong>Request Sent!</strong>
+            <p>Thanks! We'll be in touch within 24 hours.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="faq section">
+    <div class="container">
+      <div class="section-header centered">
+        <p class="section-eyebrow">Questions</p>
+        <h2 class="section-title">Frequently Asked</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question">What should I bring on a charter?
+            <span class="faq-arrow">&#8964;</span>
+          </button>
+          <div class="faq-answer">
+            <p>Dress in layers — the Bay can be cool and breezy even on sunny days. Bring food and beverages you'd like to enjoy on the water (we have a cooler), sunscreen, and a light jacket. Soft-soled shoes are preferred to protect the deck.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">What if the weather is bad?
+            <span class="faq-arrow">&#8964;</span>
+          </button>
+          <div class="faq-answer">
+            <p>Safety is our top priority. We monitor weather closely before every charter. In the case of unsafe conditions, we'll reschedule at no charge. Light rain or fog rarely cancels a trip — the Bay is beautiful in all weather!</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Can I bring alcohol on board?
+            <span class="faq-arrow">&#8964;</span>
+          </button>
+          <div class="faq-answer">
+            <p>Yes! You're welcome to bring beer, wine, and spirits for your group. We ask that all guests drink responsibly and that the designated captain (that's us) stays sober. We have a cooler to keep everything cold.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Is sailing experience required?
+            <span class="faq-arrow">&#8964;</span>
+          </button>
+          <div class="faq-answer">
+            <p>Not at all! Our charters are fully captained — you just sit back and enjoy. If you'd like to learn the ropes, just let us know and we'll get you involved. All experience levels are welcome.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Where do we depart from?
+            <span class="faq-arrow">&#8964;</span>
+          </button>
+          <div class="faq-answer">
+            <p>We typically depart from the San Francisco waterfront. Specific marina details will be provided when your booking is confirmed. We can sometimes accommodate departures from other Bay Area marinas — just ask.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">How do I pay?
+            <span class="faq-arrow">&#8964;</span>
+          </button>
+          <div class="faq-answer">
+            <p>After we confirm your booking, we'll send a secure payment link. We accept all major credit cards. A deposit is required to hold your date, with the balance due before departure.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="footer-logo">
+            <span class="logo-icon">&#9651;</span>
+            OYC Sailing
+          </a>
+          <p>Private yacht charters on San Francisco Bay. Setting sail since 2014.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram" class="social-link">&#9673; Instagram</a>
+            <a href="#" aria-label="Facebook" class="social-link">&#9673; Facebook</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#boat">The Boat</a></li>
+            <li><a href="#experiences">Experiences</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#book">Book Now</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Experiences</h4>
+          <ul>
+            <li><a href="#book">Sunset Cruise</a></li>
+            <li><a href="#book">Bay Adventure</a></li>
+            <li><a href="#book">Golden Gate Passage</a></li>
+            <li><a href="#book">Private Celebration</a></li>
+            <li><a href="#book">Corporate Charter</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:info@oycsailing.com">info@oycsailing.com</a></li>
+            <li><a href="tel:+14155550199">(415) 555-0199</a></li>
+            <li><span>San Francisco Bay, CA</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 OYC Sailing. All rights reserved. USCG Licensed &amp; Insured.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
